@@ -1,0 +1,137 @@
+# Other aluminum PowerBooks, and the iBook G4 of 2004
+
+The ROM file for the [PowerBook5,4](PowerBook5-4.md) was made for that one model, and has run on no other. Still, three of its changes can help
+other models too: gigabit Ethernet, the PC Card slot, and the speed switch for CPU Speed. They act on every Mac that has the same parts,
+and most aluminum PowerBooks have some of them. This page says what I expect the file to do on each.
+
+> **Nobody has tried any of this yet.** It is concluded from the parts that these PowerBooks have, as startup logs and their owners describe them, and
+> from what works on my PowerBook5,4 and my iBook. If you try the file on another PowerBook, please [tell me](../../issues) how it went,
+> also if it did nothing.
+
+[Front page](README.md) | [What to expect](#what-to-expect) | [The iBook G4 of 2004](#the-ibook-g4-of-2004) | [How to try it](#how-to-try-it) |
+[Good to know](#good-to-know) | [What you could find out in a few minutes](#what-you-could-find-out-in-a-few-minutes) |
+[Where this comes from](#where-this-comes-from)
+
+## What to expect
+
+| PowerBook | What the file should do for it, as it is | What a later version could add (not in this file) |
+|---|---|---|
+| **PowerBook5,5**<br>17-inch, 1.5 GHz (2004) | Gigabit Ethernet, the PC Card slot, full speed with [CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed) | Start without typing, full speed from the start, the brightness keys, and start with a CPU plugin installed, a first step towards sleep |
+| **PowerBook5,6**<br>15-inch, 1.5 and 1.67 GHz (early 2005) | The same | The same |
+| **PowerBook5,7**<br>17-inch, 1.67 GHz (early 2005) | The same | The same |
+| **PowerBook5,2** and **5,3**<br>15- and 17-inch, 1.0 to 1.33 GHz (late 2003) | Gigabit Ethernet, the PC Card slot | Start without typing, the brightness keys |
+| **PowerBook6,4** and **6,8**<br>12-inch, 1.33 and 1.5 GHz (2004 and 2005) | Full speed with CPU Speed | Start without typing, full speed from the start |
+| **PowerBook5,1**<br>17-inch, 1.0 GHz (early 2003) | The PC Card slot, for which it has [a ROM file of its own](PowerBook5-1.md), and perhaps gigabit Ethernet | Nothing more that I know of |
+| **PowerBook6,1** and **6,2**<br>12-inch, 867 MHz and 1.0 GHz (2003) | Nothing. **Keep the ROM file made for your model,** see the [front page](README.md#which-laptop-do-you-have) | Nothing |
+| **PowerBook5,8** and **5,9**<br>15- and 17-inch, 1.67 GHz (late 2005) | Nothing: I have found nobody who got Mac OS 9 to start on them | Nothing yet |
+
+**The PowerBook5,5 is the closest relative of the 5,4,** and should gain the most. The ones below it differ more:
+
+- **PowerBook5,6: the sound.** Its owners type a line with the word `screamer`, which hides the sound chip from Mac OS 9 ([topic
+  4781](https://forums.macos9lives.com/index.php?topic=4781.0)). The one who found it could not start without it, and wrote first that there
+  is no sound with it, and later that there was. I know of nobody who started a 5,6 without that line: the owner in that topic who got
+  sound by leaving it out has a [PowerBook5,2](https://forums.macos9lives.com/index.php?topic=7607.0). There may be another way: it is the
+  same chip as in the iBook, wired in the same way, so [iBook Sound](iBook-PowerBook6-7.md) could probably be taught to play on it.
+- **PowerBook5,7: the sound.** The one owner I know of who runs Mac OS 9 on it could not start without that line, and so has no sound. The
+  5,7 has another sound chip, for which I know no Mac OS 9 driver.
+- **PowerBook5,6, 5,7 and 6,8: the trackpad.** It is on USB, as in the iBook, and Mac OS 9 moves the pointer very slowly with it.
+- **PowerBook5,2 and 5,3: the speed.** Their processor, a 7447, also starts at a lower speed (a 1.25 GHz one at 768 MHz, as a startup log
+  shows), but it is switched in another way than the 7447A, so CPU Speed cannot do it. *NV34 CPU* from Martin Stedron's
+  [macos9-nv34-driver](https://github.com/matrasoriginal/macos9-nv34-driver) switches the same processor in the 12-inch PowerBook6,2. Whether it
+  works in a 5,2 or 5,3 I do not know.
+- **PowerBook5,3: two owners already have ROM files with working brightness keys,** in the topics [4841](https://forums.macos9lives.com/index.php?topic=4841.0) and
+  [6878](https://forums.macos9lives.com/index.php?topic=6878.0). Mine would take that away again.
+- **PowerBook6,8: the sound.** It has none under Mac OS 9 so far. It may be another case for iBook Sound.
+- **PowerBook5,1:** take [its own ROM file](PowerBook5-1.md), which two owners have tested. The PowerBook5,4's is only worth a try there if you need
+  Ethernet on a gigabit network.
+
+**What gigabit Ethernet means here:** with the community's ROM file, owners of a 5,1 and a 5,2 report that Ethernet works at 10 or 100 Mbit/s, but
+that nothing arrives on a gigabit network. Nothing arrived there on my PowerBook5,4 either, and this file cured it.
+
+## The iBook G4 of 2004
+
+This is the PowerBook6,5, with a 12- or 14-inch screen and 1.07 (sold as 1 GHz), 1.2 or 1.33 GHz. It has the same processor as the iBook of mid 2005. A startup
+log shows that it, too, [starts at half speed](https://dmesgd.nycbug.org/index.cgi?do=view&id=4306), and Mac OS 9
+[leaves it there](https://forums.macos9lives.com/index.php?topic=4841.0), as darthnVader found.
+
+The [iBook's ROM file](README.md#what-is-here-and-for-which-laptops), `MacOSROM_iBook_PowerBook6-7_r6.bin`, should help it with one thing: together with
+[CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed) it should run at full speed. The rest should stay as it is with the community's
+file, which mine is based on. To try it, follow the steps below with the iBook's file instead of the PowerBook's.
+
+iBook Sound and Trackpad Driver are not for this iBook. The first only accepts the two iBooks of mid 2005, and the second is for a trackpad
+on USB, which this one does not have.
+
+## How to try it
+
+1. **Make sure that you can start the laptop with Mac OS X,** from another disk or partition.
+2. In Mac OS 9, expand `MacOSROM_PowerBook5-4_r3s4fdgk.bin` with StuffIt Expander (on the iBook, `MacOSROM_iBook_PowerBook6-7_r6.bin`), and put the
+   new **Mac OS ROM** into a folder at the top of the Mac OS 9 disk.
+3. Start Mac OS X. If you made your Open Firmware lines permanent, they may keep it from starting: then type `setenv use-nvramrc? false` and
+   `reset-all` in Open Firmware first.
+4. Move the old **Mac OS ROM** out of the System Folder into another folder, and the new one in. No second ROM file may be in the System Folder,
+   not even under another name. **Keep the old one:** if Mac OS 9 does not start, put it back the same way.
+5. **Change nothing else.** Mac OS 9 still needs the Open Firmware lines that you use today (if you turned them off in step 3,
+   `setenv use-nvramrc? true` and `reset-all` turn them on again), and the Multiprocessing folder still has to stay out of Extensions. Do not
+   install the CPU plugin or Sleep Assistant.
+6. On a PowerBook with a 7447A (5,5, 5,6, 5,7, 6,4 and 6,8) and on the iBook, install [CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed).
+   It runs the processor at full speed by itself. Read [Heat](#good-to-know) first.
+
+I found nothing in the two files that should make a start worse than with the community's file they are based on. One thing nobody has tried: the
+PowerBook's also tells Mac OS 9 that the Mac can take PC Cards, even where there is no slot, as in the 12-inch models.
+
+## Good to know
+
+- **Heat:** CPU Speed runs the processor at full speed from its first start on, and on these laptops nothing slows it down if it gets too hot. **If
+  yours gets hot, choose Automatic or Half speed.** The owner of a PowerBook5,3 reports in
+  [topic 4841](https://forums.macos9lives.com/index.php?topic=4841.0) that it got quite hot, because its fans never run under Mac OS 9, and shows a startup
+  script there that turns them on.
+- **Sleep:** none of these laptops can sleep with these files. It takes the model's name in the ROM file, the CPU plugin, and work on Sleep
+  Assistant, which knows only the PowerBook5,4 and the PowerBook6,7.
+- **The other pieces** do not need a ROM file of mine: the [ATI extensions](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx) for the PowerBooks with a
+  Mobility Radeon 9600 or 9700 (5,2 to 5,7), the [keyboard light](https://github.com/UnexpectedBomb/MacOS9-Keyboard-Backlight), and
+  [AirPort Extreme](https://github.com/UnexpectedBomb/MacOS9-Airport-Extreme). Their pages say on which models they should work.
+
+### Full speed without any ROM file
+
+On a laptop with a 7447A, this line should do it too. Type it in Open Firmware (hold Command-Option-O-F at startup), before the lines that
+start Mac OS 9:
+
+```
+dev /cpus/PowerPC,G4 set-dfs-high
+```
+
+Nothing slows the processor down then, however hot it gets.
+
+The line is what my ROM files do on the PowerBook5,4 and on the iBook of mid 2005 at each start. The owner of a PowerBook6,4 typed it in 2005 and then
+[measured](https://mail-index.netbsd.org/port-macppc/2005/01/22/0003.html) 1337 MHz instead of 669. The owner of an iBook of late 2004
+[measured](https://mail-index.netbsd.org/port-macppc/2005/01/30/0002.html) 1204 MHz. Both did that in NetBSD, not in Mac OS 9.
+
+## What you could find out in a few minutes
+
+If you own a 5,5, 5,6, 5,7, 6,4 or 6,8, or the iBook 6,5, these two answers would show whether its name can simply be added to the file:
+
+1. In Open Firmware, type `dev /cpus/PowerPC,G4@0 words`. Is `set-dfs-high` in the list?
+2. In Mac OS X, type this in the Terminal, and send me what it prints:
+
+   ```
+   ioreg -p IODeviceTree -l -w0 | egrep 'phy-id|backlight-control|panel-family|prim-info|layout-id|cpu-vcore-select'
+   ```
+
+   Please send only these lines. The whole list also holds your serial number and your Ethernet address.
+
+An [issue](../../issues) is the best place for them.
+
+## Where this comes from
+
+- **Parts:** startup logs of these PowerBooks under BSD systems, at the [NYC*BUG dmesg archive](https://dmesgd.nycbug.org/index.cgi):
+  [5,5](https://dmesgd.nycbug.org/index.cgi?do=view&id=4435), [5,7](https://dmesgd.nycbug.org/index.cgi?do=view&id=2478),
+  [5,2](https://dmesgd.nycbug.org/index.cgi?do=view&id=5373), [5,8](https://dmesgd.nycbug.org/index.cgi?do=view&id=4574),
+  [6,4](https://dmesgd.nycbug.org/index.cgi?do=view&id=2604), [6,5](https://dmesgd.nycbug.org/index.cgi?do=view&id=2324) and
+  [6,8](https://dmesgd.nycbug.org/index.cgi?do=view&id=3573), and the firmware's
+  [description of a 5,6](https://people.freebsd.org/~alfredo/tmp/A1106-alfredo.txt).
+- **What owners see under Mac OS 9:** topics on macos9lives, above all
+  [4781](https://forums.macos9lives.com/index.php?topic=4781.0) (5,6 and later), [4766](https://forums.macos9lives.com/index.php?topic=4766.0) (5,5),
+  [4841](https://forums.macos9lives.com/index.php?topic=4841.0) and [6878](https://forums.macos9lives.com/index.php?topic=6878.0) (5,3),
+  [3912](https://forums.macos9lives.com/index.php?topic=3912.0) (5,1 and 5,2), [4216](https://forums.macos9lives.com/index.php?topic=4216.0) (6,8) and
+  [7880](https://forums.macos9lives.com/index.php?topic=7880.0) (several).
+- **What the changes need:** my own notes on the PowerBook5,4 and the iBook G4.
