@@ -43,7 +43,7 @@ SOFTWARE.
 - **Mac OS ROM and Apple CPU Plugins** are Apple's. The files on the Releases page are Apple's, with the changes that this source makes. The ROM file
   that they start from was put together by darthnVader for the community of [Mac OS 9 Lives](https://macos9lives.com).
 - **[tbxi](https://github.com/elliotnunn/tbxi)** and **[tbxi-patches](https://github.com/elliotnunn/tbxi-patches),** by Elliot Nunn. The builder runs them
-  from your own copy. The NanoKernel's entry for the 7447A, in the PowerBook5,4's and the iBook's ROM files, comes from the second one.
+  from your own copy. The NanoKernel's entry for the 7447A, in both ROM files, comes from the second one.
 - **The PC Card slot's changes** come from the scripts of [MacOS9-AlBook-CardBus](https://github.com/UnexpectedBomb/MacOS9-AlBook-CardBus), which the
   builder runs as well.
 

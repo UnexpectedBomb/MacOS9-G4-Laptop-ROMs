@@ -1,8 +1,8 @@
-# Mac OS 9 on the 14-inch iBook G4 of mid 2005 (PowerBook6,7)
+# Mac OS 9 on the iBook G4 of mid 2005 (PowerBook6,7)
 
-This page is for the 14-inch iBook G4 with 1.42 GHz, Apple's last one. Every piece here has run on mine (model A1134) with Mac OS 9.2.2,
-some of them as test builds from before the release. The 12-inch one of the same year has the same model identifier, but there is
-something better for it: see [The 12-inch iBook](#the-12-inch-ibook).
+This page is for Apple's last iBook G4. Every piece here has run on mine, the 14-inch one with 1.42 GHz (model A1134), with Mac OS 9.2.2,
+some of them as test builds from before the release. The 12-inch one with 1.33 GHz has the same model identifier. All of it should work there
+too, but nobody has tried it on one yet: see [The 12-inch iBook](#the-12-inch-ibook).
 
 [Front page](README.md) | [The 12-inch iBook](#the-12-inch-ibook) | [What works](#what-works) | [What to install](#what-to-install) |
 [How to install it](#how-to-install-it) | [If Mac OS 9 is not on it yet](#if-mac-os-9-is-not-on-it-yet) | [Good to know](#good-to-know) |
@@ -10,11 +10,15 @@ something better for it: see [The 12-inch iBook](#the-12-inch-ibook).
 
 ## The 12-inch iBook
 
-If your iBook G4 of mid 2005 has a 12-inch screen (1.33 GHz), use Bruno Castelló's [MacOS9-Sleep](https://github.com/brunocastello/MacOS9-Sleep) and what
-its [install guide](https://github.com/brunocastello/MacOS9-Sleep/blob/main/docs/INSTALL.md) lists. Bruno made it for the 12-inch and tests it
-there. Mine has only ever run on the 14-inch.
+There are two sets for the iBook with a 12-inch screen:
 
-**Install one of the two sets, not a mix.** They do the same things in different ways, and nobody has tried them together. Bruno's set keeps the ROM
+- **This one.** It has only ever run on the 14-inch. As far as I know, the 12-inch has the same chips, and iBook Sound and Trackpad Driver accept
+  it too.
+- **Bruno Castelló's:** [MacOS9-Sleep](https://github.com/brunocastello/MacOS9-Sleep) and what its
+  [install guide](https://github.com/brunocastello/MacOS9-Sleep/blob/main/docs/INSTALL.md) lists. Bruno made it for the 12-inch and tests it there,
+  so for now it is the safer choice.
+
+**Install one of the two, not a mix.** They do the same things in different ways, and nobody has tried them together. Bruno's set keeps the ROM
 file of the installation, for example, and mine replaces it.
 
 On the 14-inch I have not tried Bruno's set. Its sound driver, Sound Support, only accepts the 12-inch.
@@ -40,7 +44,7 @@ In this order. Every file is a `.bin` that StuffIt Expander opens, unless its ow
 
 | | What | Where to get it | Where it goes |
 |---|---|---|---|
-| 1 | **Mac OS ROM**, from `MacOSROM_iBook_PowerBook6-7_r6.bin` | [Releases](../../releases) | System Folder, in place of the one there |
+| 1 | **Mac OS ROM**, from `MacOSROM_iBook2005_1.0.bin` | [Releases](../../releases) | System Folder, in place of the one there |
 | 2 | **Apple CPU Plugins 7447A**, for sleep | [Releases](../../releases) | System Folder > Extensions > Multiprocessing, in place of **Apple CPU Plugins** |
 | 3 | **Sleep Assistant** 2.0 or later, for sleep | [MacOS9-Sleep-Assistant](https://github.com/UnexpectedBomb/MacOS9-Sleep-Assistant) | Extensions |
 | 4 | **iBook Sound** 1.1 | [Releases](../../releases) | Extensions |

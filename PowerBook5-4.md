@@ -1,8 +1,10 @@
 # Mac OS 9 on the 15-inch PowerBook G4 of 2004 (PowerBook5,4)
 
-This page is for the 15-inch aluminum PowerBook G4 with 1.5 GHz. Every piece here has run on mine (model A1095) with Mac OS 9.2.2, some
-of them as test builds from before the release. The 1.33 GHz one has the same model identifier, and samoflange worked out the sound part on
-one. So all of it should work there too, but nobody has tried this ROM file on it yet.
+This page is for the 15-inch aluminum PowerBook G4 of 2004, model identifier PowerBook5,4. **Do not follow it on a PowerBook5,6,** the 15-inch of
+early 2005, which was also sold with 1.5 GHz: Mac OS 9 would most likely not start there. See [Other PowerBooks](Other-PowerBooks.md) for that one.
+
+Every piece here has run on mine, a 1.5 GHz one (model A1095), with Mac OS 9.2.2. The 1.33 GHz one has the same model identifier, and samoflange
+worked out the sound part on one. So all of it should work there too, but nobody has tried this ROM file on it yet.
 
 [Front page](README.md) | [What works](#what-works) | [What to install](#what-to-install) | [How to install it](#how-to-install-it) |
 [If Mac OS 9 is not on it yet](#if-mac-os-9-is-not-on-it-yet) | [Good to know](#good-to-know) |
@@ -32,7 +34,7 @@ In this order. Every file is a `.bin` that StuffIt Expander opens, unless its ow
 
 | | What | Where to get it | Where it goes |
 |---|---|---|---|
-| 1 | **Mac OS ROM**, from `MacOSROM_PowerBook5-4_r3s4fdgk.bin` | [Releases](../../releases) | System Folder, in place of the one there |
+| 1 | **Mac OS ROM**, from `MacOSROM_AlBook_1.0.bin` | [Releases](../../releases) | System Folder, in place of the one there |
 | 2 | **Apple CPU Plugins 7447A**, for sleep | [Releases](../../releases) | System Folder > Extensions > Multiprocessing, in place of **Apple CPU Plugins** |
 | 3 | **Sleep Assistant** 2.0 or later, for sleep | [MacOS9-Sleep-Assistant](https://github.com/UnexpectedBomb/MacOS9-Sleep-Assistant) | Extensions |
 | 4 | **ATI Jasper Display Driver**, **ATI R3xx 2D Accelerator** and **ATI R3xx 3D Accelerator**, for the screen, windows and games | [MacOS9-Radeon-R3xx](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx) | Extensions. **First turn off nine of ATI's own extensions,** as that page says |

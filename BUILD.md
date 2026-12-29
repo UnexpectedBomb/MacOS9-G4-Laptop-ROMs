@@ -34,29 +34,22 @@ way that keeps both forks. The commands below call it `$BASE`:
 BASE="/path/to/Mac OS ROM"
 ```
 
-The PowerBook5,4's:
+The AlBook's:
 
 ```bash
-build/python/bin/python3 src/rom/build-laptop-rom.py "$BASE" r3s4fdgk build/PowerBook5-4.hqx \
+build/python/bin/python3 src/rom/build-laptop-rom.py "$BASE" r3s4fdgk build/AlBook.hqx \
     --cpu --dfs --cardbus --nk --nonap --nosel12 --gmac --dfscall \
     --forth=src/rom/forth/sound-54.fth --forth=src/rom/forth/backlight-54.fth --forth=src/rom/forth/pmu-nospeed-54.fth
-build/python/bin/python3 src/rom/make-rom-bin.py build/PowerBook5-4.hqx build/PowerBook5-4.bin
+build/python/bin/python3 src/rom/make-rom-bin.py build/AlBook.hqx build/AlBook.bin
 ```
 
 The iBook's:
 
 ```bash
-build/python/bin/python3 src/rom/build-laptop-rom.py "$BASE" r6 build/iBook6-7.hqx --dfscall --nk --nonap --nosel12 \
+build/python/bin/python3 src/rom/build-laptop-rom.py "$BASE" r6 build/iBook2005.hqx --dfscall --nk --nonap --nosel12 \
     --forth=src/rom/forth/cpu-7447a-pb67.fth --forth=src/rom/forth/i2s-screamer-pb67.fth --forth=src/rom/forth/dfs-high-pb67.fth \
     --forth=src/rom/forth/pmu-nospeed-pb67.fth --forth=src/rom/forth/backlight-pb67.fth
-build/python/bin/python3 src/rom/make-rom-bin.py build/iBook6-7.hqx build/iBook6-7.bin
-```
-
-The PowerBook5,1's:
-
-```bash
-build/python/bin/python3 src/rom/build-laptop-rom.py "$BASE" cb2 build/PowerBook5-1.hqx --cardbus
-build/python/bin/python3 src/rom/make-rom-bin.py build/PowerBook5-1.hqx build/PowerBook5-1.bin
+build/python/bin/python3 src/rom/make-rom-bin.py build/iBook2005.hqx build/iBook2005.bin
 ```
 
 Each takes a few seconds. The builder takes its own result apart again and compares every file in it with the original. It stops if anything
@@ -73,7 +66,7 @@ differs that the chosen changes do not own.
 | `--nk --nonap --nosel12` | the NanoKernel: an entry for the 7447A in its table of processors. The entry is Elliot Nunn's; the two other options leave out the rest of that patch and set Apple's own way of idling |
 | `--dfscall` | the NanoKernel: call 113, for CPU Speed |
 | `--gmac` | Apple's Ethernet driver: the Marvell 88E1111 |
-| `--cardbus` | the three changes for the PC Card slot |
+| `--cardbus` | the three changes for the PC Card slot, made by the scripts of MacOS9-AlBook-CardBus |
 
 Each Forth file (`.fth`) begins with why it is needed and where its values come from. **To make a ROM file for another PowerBook,** copy the PowerBook5,4's
 Forth files, change the model name in them, and check every value against that PowerBook's firmware first.
@@ -124,9 +117,8 @@ the iBook and expand with StuffIt Expander. Each script first runs its tests on 
 
 | release file | bytes | md5 |
 |---|---|---|
-| `MacOSROM_PowerBook5-4_r3s4fdgk.bin` | 3,413,504 | `b751344a1eab8aa3d539eb39940843d1` |
-| `MacOSROM_iBook_PowerBook6-7_r6.bin` | 3,413,376 | `681470526a706d81e8ef29c98698adea` |
-| `MacOSROM_PowerBook5-1_cb2.bin` | 3,413,376 | `d3eb794755abda87f98569943552e578` |
+| `MacOSROM_AlBook_1.0.bin` | 3,413,504 | `b751344a1eab8aa3d539eb39940843d1` |
+| `MacOSROM_iBook2005_1.0.bin` | 3,413,376 | `681470526a706d81e8ef29c98698adea` |
 | `AppleCPUPlugins_7447A.bin` | 80,128 | `83598611b67bb91a0cbca4ac041d63d9` |
 | `iBookSound_1.1.bin` | 94,848 | `7b8d65544d56a7e3c6acf16ffc51e1a5` |
 | `TrackpadDriver_1.2.2.bin` | 92,928 | `83fa7d662a640b328acea445d3ef2b49` |
@@ -137,9 +129,8 @@ Yours have other md5s, and differ in these things only:
 
   | | data fork | resource fork |
   |---|---|---|
-  | the PowerBook5,4's ROM file | 2,796,934 bytes, `95207fc166b91083c765065534874fcd` | 616,301 bytes, `a81923eb776781f9332275138cec3942` |
+  | the AlBook's ROM file | 2,796,934 bytes, `95207fc166b91083c765065534874fcd` | 616,301 bytes, `a81923eb776781f9332275138cec3942` |
   | the iBook's ROM file | 2,796,918 bytes, `189c8be8d13069224eefc7bd4ff46954` | 616,301 bytes, `91dc38a0f3e0d49b7e7ade380d9c1aee` |
-  | the PowerBook5,1's ROM file | 2,796,838 bytes, `22ad577f9e8c02defc0a3eed91485660` | 616,301 bytes, `8a4846ecf853d2bbe457a84b838f5fba` |
   | the CPU plugin | empty | 79,889 bytes, `2c5e46f8d8a751f50fa59a2ca575abb1` |
 
 - **The two extensions:** the date and time of the build, in the program and in the MacBinary header. In iBook Sound also the paths of two source
@@ -164,9 +155,10 @@ Yours have other md5s, and differ in these things only:
 
 ## Reading the comments
 
-- **"The AlBook"** is the PowerBook5,4. **"albook-cb2"** is the PowerBook5,1's ROM file, under its name in
+- **"The AlBook"** is my PowerBook5,4. **"albook-cb2"** is the earlier ROM file in which the PC Card slot's changes were tested, in
   [MacOS9-AlBook-CardBus](https://github.com/UnexpectedBomb/MacOS9-AlBook-CardBus).
-- **Names such as r1, r3s4fdgk and r6** are steps of the ROM files. Each letter of the PowerBook5,4's stands for a change that was added.
+- **Names such as r1, r3s4fdgk and r6** are steps of the ROM files. The AlBook's 1.0 is r3s4fdgk, and the iBook's 1.0 is r6. Each letter of the
+  AlBook's stands for a change that was added.
 - **Numbered runs,** such as "run 41", are tests on my laptops, whose logs I keep to myself.
 - **R3xx CPU Probe, AlBook Probe, Sound Tree and Sleep Check** are small test programs of mine that are not published.
 - **[measured]** means seen in a log, **[read]** seen in code or a document, and **[inferred]** concluded from those.
