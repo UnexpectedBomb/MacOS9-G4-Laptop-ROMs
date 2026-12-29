@@ -61,8 +61,8 @@ and in which order to install it.** On the other laptops it is the ROM file, wit
 
 | File | What it is | Compatible laptops |
 |---|---|---|
-| `MacOSROM_AlBook_1.0.bin` | The **Mac OS ROM** file for AlBooks | **Tested:** PowerBook5,4 (1.5 GHz)<br>**Expected, all of it:** PowerBook5,4 (1.33 GHz)<br>**Expected, parts of it:** PowerBook5,1, 5,2, 5,3, 5,5, 5,6, 5,7, 6,4 and 6,8. The table above says which parts |
-| `MacOSROM_iBook2005_1.0.bin` | The **Mac OS ROM** file for the iBook G4 of mid 2005 | **Tested:** PowerBook6,7 (14-inch)<br>**Expected, all of it:** PowerBook6,7 (12-inch)<br>**Expected, full speed only, and only together with CPU Speed:** PowerBook6,5 |
+| `MacOSROM_AlBook_1.0.bin` | The **Mac OS ROM** file for AlBooks | **Tested:** PowerBook5,4 (1.5 GHz)<br>**Expected, all features:** PowerBook5,4 (1.33 GHz)<br>**Expected, some features:** PowerBook5,1, 5,2, 5,3, 5,5, 5,6, 5,7, 6,4 and 6,8. The table above says which parts |
+| `MacOSROM_iBook2005_1.0.bin` | The **Mac OS ROM** file for the iBook G4 of mid 2005 | **Tested:** PowerBook6,7 (14-inch)<br>**Expected, all features:** PowerBook6,7 (12-inch)<br>**Expected, full speed only, using CPU Speed:** PowerBook6,5 |
 | `AppleCPUPlugins_7447A.bin` | **Apple CPU Plugins 7447A**: Apple's CPU plugin, changed for the 7447A, the processor of the PowerBook5,4 and the iBook. They need it to sleep | **Tested:** PowerBook5,4 (1.5 GHz), PowerBook6,7 (14-inch)<br>**Expected:** PowerBook5,4 (1.33 GHz), PowerBook6,7 (12-inch)<br>Only together with my ROM file. **For no other Mac,** and no other AlBook |
 | `iBookSound_1.1.bin` | **iBook Sound** 1.1: sound from the speakers and in headphones | **Tested:** PowerBook6,7 (14-inch)<br>**Expected:** PowerBook6,7 (12-inch)<br>It does nothing on any other Mac |
 | `TrackpadDriver_1.2.2.bin` | **Trackpad Driver** 1.2.2: a pointer that moves at a normal speed, taps, and scrolling with two fingers | **Tested:** PowerBook6,7 (14-inch)<br>**Expected:** PowerBook6,7 (12-inch)<br>It does nothing on any other Mac |
