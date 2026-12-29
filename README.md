@@ -53,7 +53,7 @@ models, and how to try it. If you do, please [tell me](../../issues) how it went
 My [Field Guide for all unsupported G4 machines](https://forums.macos9lives.com/index.php?topic=7920.0) on macos9lives shows what works
 on every one of the later G4 Macs.
 
-## What is here, and for which laptops
+## The ROM files
 
 These files are on the [Releases](../../releases) page. For the PowerBook5,4 and the iBook of mid 2005, **the laptop's page says what else to get,
 and in which order to install it.** On the other laptops it is the ROM file, with CPU Speed where the table above names it.
