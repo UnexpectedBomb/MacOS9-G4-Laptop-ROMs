@@ -4,7 +4,7 @@ This page is for the 15-inch aluminum PowerBook G4 of 2004, model identifier Pow
 early 2005, which was also sold with 1.5 GHz: Mac OS 9 would most likely not start there. See [Other PowerBooks](Other-PowerBooks.md) for that one.
 
 Every piece here has run on mine, a 1.5 GHz one (model A1095), with Mac OS 9.2.2. The 1.33 GHz one has the same model identifier, and samoflange
-worked out the sound part on one. So all of it should work there too, but nobody has tried this ROM file on it yet.
+worked out the sound part on one. So all of it should work there too, but I haven't gotten any reports from one yet.
 
 [Front page](README.md) | [What works](#what-works) | [What to install](#what-to-install) | [How to install it](#how-to-install-it) |
 [If Mac OS 9 is not on it yet](#if-mac-os-9-is-not-on-it-yet) | [Good to know](#good-to-know) |
@@ -124,9 +124,9 @@ This is how I did it, once, on one PowerBook. I did not have this ROM file then,
   next version of my Bluetooth driver installed. Version 18.7 and older keep the PowerBook awake, and without any Bluetooth driver I have not
   tried it.
 - **The lid:** closing it does nothing on mine, in Mac OS X either, so that is a fault of my PowerBook. It should put yours to sleep, but
-  nobody has tried it.
+  I have no reports on that yet.
 - **Heat:** at full speed the PowerBook gets warmer. Choose Automatic in CPU Speed if you do not want that. CPU Speed also switches to half
-  speed when it gets too hot, as Mac OS X does.
+  speed when it gets too hot, as Mac OS X does. Without CPU Speed nothing slows it down: the ROM file alone already runs it at full speed.
 - **The second display:** choose its own size in Monitors. A smaller picture gets a black border, because ATI's driver can enlarge the
   picture of the built-in screen only.
 

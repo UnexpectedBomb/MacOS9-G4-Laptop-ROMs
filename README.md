@@ -30,12 +30,12 @@ Model. An iBook G4 calls itself PowerBook6,3, 6,5 or 6,7.
 |---|---|---|---|
 | **PowerBook G4 15-inch,** 1.5 GHz (2004) | PowerBook5,4 | AlBook | **Tested:** all features listed **[here](PowerBook5-4.md)** |
 | PowerBook G4 15-inch, 1.33 GHz (2004) | PowerBook5,4 | AlBook | **Expected:** all features listed [here](PowerBook5-4.md) |
-| PowerBook G4 17-inch, 1.5 GHz (2004) | PowerBook5,5 | AlBook | **Expected:** full speed with [CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed), gigabit Ethernet, Cardbus |
-| PowerBook G4 15-inch, 1.5 and 1.67 GHz (early 2005) | PowerBook5,6 | AlBook | **Expected:** full CPU speed, gigabit Ethernet, Cardbus |
-| PowerBook G4 17-inch, 1.67 GHz (early 2005) | PowerBook5,7 | AlBook | **Expected:** full CPU speed, gigabit Ethernet, Cardbus |
-| PowerBook G4 15-inch, 1.0 and 1.25 GHz (late 2003) | PowerBook5,2 | AlBook | **Expected:** gigabit Ethernet, Cardbus |
-| PowerBook G4 17-inch, 1.33 GHz (late 2003) | PowerBook5,3 | AlBook | **Expected:** gigabit Ethernet, Cardbus. If your brightness keys work, keep the ROM file you have |
-| PowerBook G4 17-inch, 1.0 GHz (early 2003) | PowerBook5,1 | AlBook | **Expected:** gigabit Ethernet, Cardbus. Two owners have tested the slot's repair on theirs, in [an earlier ROM file](https://github.com/UnexpectedBomb/MacOS9-AlBook-CardBus) |
+| PowerBook G4 17-inch, 1.5 GHz (2004) | PowerBook5,5 | AlBook | **Expected:** full speed with [CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed), gigabit Ethernet, CardBus |
+| PowerBook G4 15-inch, 1.5 and 1.67 GHz (early 2005) | PowerBook5,6 | AlBook | **Expected:** full speed with CPU Speed, gigabit Ethernet, CardBus |
+| PowerBook G4 17-inch, 1.67 GHz (early 2005) | PowerBook5,7 | AlBook | **Expected:** full speed with CPU Speed, gigabit Ethernet, CardBus |
+| PowerBook G4 15-inch, 1.0 and 1.25 GHz (late 2003) | PowerBook5,2 | AlBook | **Expected:** gigabit Ethernet, CardBus |
+| PowerBook G4 17-inch, 1.33 GHz (late 2003) | PowerBook5,3 | AlBook | **Expected:** gigabit Ethernet, CardBus. If your brightness keys work, keep the ROM file you have |
+| PowerBook G4 17-inch, 1.0 GHz (early 2003) | PowerBook5,1 | AlBook | **Expected:** gigabit Ethernet, CardBus. Two owners have tested the slot's repair on theirs, in [an earlier ROM file](https://github.com/UnexpectedBomb/MacOS9-AlBook-CardBus) |
 | PowerBook G4 12-inch, 1.33 and 1.5 GHz (2004 and 2005) | PowerBook6,4 and 6,8 | AlBook | **Expected:** full speed with CPU Speed |
 | **iBook G4 14-inch,** 1.42 GHz (mid 2005) | PowerBook6,7 | iBook | **Tested:** all features listed **[here](iBook-PowerBook6-7.md)** |
 | iBook G4 12-inch, 1.33 GHz (mid 2005) | PowerBook6,7 | iBook | **Expected:** all features listed [here](iBook-PowerBook6-7.md). Bruno Castelló has made [another set](iBook-PowerBook6-7.md#the-12-inch-ibook) for this one and tested it there, so for now that is the safer choice. Install one set or the other; don't mix them |
@@ -82,7 +82,7 @@ Both start from the ROM file that the community uses on these Macs, by darthnVad
 | **Sleep:** a CPU plugin can load without freezing the startup. Apple CPU Plugins 7447A then puts the processor to sleep | PowerBook5,4 | PowerBook6,7 |
 | **CPU Speed:** the control panel can switch between full and half speed | PowerBook5,4 to 5,7, 6,4 and 6,8 | PowerBook6,5 and 6,7 |
 | **Ethernet** works on a gigabit network too | PowerBook5,2 to 5,7, and perhaps 5,1 | not needed |
-| **The PC Card slot** works | PowerBook5,1 to 5,7 | has none |
+| **CardBus:** the PC Card slot works | PowerBook5,1 to 5,7 | has none |
 
 The first five ask for the model's name first, so each acts only on the model that I made it for. Sound and brightness also need values that
 differ from model to model. The last three act wherever Mac OS 9 finds the part that they are for. Only the PowerBook5,4 and the 14-inch iBook
@@ -108,8 +108,7 @@ runs.
 - **Sleep:** the script clears the bits that say that the processor can change its speed. With them set, and a CPU plugin installed, Mac OS 9
   tried to change it at the end of the startup, and froze. The NanoKernel gets an entry for the 7447A in its table of processors, by Elliot
   Nunn.
-- **CPU Speed:** the speed switch is a bit that only the NanoKernel can write, so the NanoKernel gets a call for it, number 113. If CPU Speed
-  says that "ROM r3s4fdgk" has this call, it means the AlBook's ROM file, by the name it had while I made it. The iBook's has the call too.
+- **CPU Speed:** the speed switch is a bit that only the NanoKernel can write, so the NanoKernel gets a call for it, number 113.
 - **Ethernet:** Apple's driver does not know the PowerBook5,4's Ethernet chip, a Marvell 88E1111, and set the wrong speed for it. Five changed
   words in the driver make it treat the chip like a similar one that it knows.
 - **The PC Card slot:** the three changes of [MacOS9-AlBook-CardBus](https://github.com/UnexpectedBomb/MacOS9-AlBook-CardBus), whose page

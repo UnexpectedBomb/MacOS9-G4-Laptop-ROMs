@@ -4,7 +4,7 @@ I made the ROM file for AlBooks, `MacOSROM_AlBook_1.0.bin`, on my [PowerBook5,4]
 changes are for that model only. The other three should help every AlBook that has the same parts: Ethernet on a gigabit network, the PC Card slot,
 and the speed switch for CPU Speed. This page says what I expect the file to do on each of the others.
 
-> **Nobody has tried this file on these models yet.** What the page says is concluded from the parts that these PowerBooks have, as startup logs and
+> **I haven't gotten any reports of this file on these models yet.** What the page says is concluded from the parts that these PowerBooks have, as startup logs and
 > their owners describe them, and from what works on my PowerBook5,4 and my iBook. Only the PC Card slot's repair has been tested on another
 > model, the PowerBook5,1. If you try the file, please [tell me](../../issues) how it went, also if it did nothing.
 
@@ -90,13 +90,14 @@ vectrex's PowerBook5,1 did not start.
 
 I found nothing in the two files that should make a start worse than with the community's file they are based on. Every change but one asks for
 the model first, or only acts on the part that it is for. The one: the AlBook's also tells Mac OS 9 that the Mac can take PC Cards, even where
-there is no slot, as in the 12-inch models. Nobody has tried that yet.
+there is no slot, as in the 12-inch models. I have no reports on that yet.
 
 ## Good to know
 
 - **Memory:** use 1.5 GB at most. With more, two bugs in Mac OS 9 itself can make it write into memory that is in use.
-- **Heat:** CPU Speed runs the processor at full speed from its first start on, and on these laptops nothing slows it down if it gets too hot. **If
-  yours gets hot, choose Automatic or Half speed.** The owner of a PowerBook5,3 reports in
+- **Heat:** CPU Speed runs the processor at full speed from its first start on. It has a heat brake with Mac OS X's limits for each model whose
+  speed it can switch, but I have no reports from any of them yet. **If yours gets hot, choose Automatic or Half speed.** On my PowerBook5,4 the fan comes on by
+  itself, at about 60 °C. But the owner of a PowerBook5,3 reports in
   [topic 4841](https://forums.macos9lives.com/index.php?topic=4841.0) that it got quite hot, because its fans never run under Mac OS 9, and shows a startup
   script there that turns them on.
 - **PC Cards:** vectrex and LarsG5 tried four cards on their PowerBook5,1s. FirmTek's SeriTek/1SM2 (eSATA) and RME's Hammerfall DSP (audio) work with

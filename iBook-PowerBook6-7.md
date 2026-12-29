@@ -2,7 +2,7 @@
 
 This page is for Apple's last iBook G4. Every piece here has run on mine, the 14-inch one with 1.42 GHz (model A1134), with Mac OS 9.2.2,
 some of them as test builds from before the release. The 12-inch one with 1.33 GHz has the same model identifier. All of it should work there
-too, but nobody has tried it on one yet: see [The 12-inch iBook](#the-12-inch-ibook).
+too, but I haven't gotten any reports from one yet: see [The 12-inch iBook](#the-12-inch-ibook).
 
 [Front page](README.md) | [The 12-inch iBook](#the-12-inch-ibook) | [What works](#what-works) | [What to install](#what-to-install) |
 [How to install it](#how-to-install-it) | [If Mac OS 9 is not on it yet](#if-mac-os-9-is-not-on-it-yet) | [Good to know](#good-to-know) |
@@ -18,7 +18,7 @@ There are two sets for the iBook with a 12-inch screen:
   [install guide](https://github.com/brunocastello/MacOS9-Sleep/blob/main/docs/INSTALL.md) lists. Bruno made it for the 12-inch and tests it there,
   so for now it is the safer choice.
 
-**Install one of the two, not a mix.** They do the same things in different ways, and nobody has tried them together. Bruno's set keeps the ROM
+**Install one of the two, not a mix.** They do the same things in different ways, and I have not tried them together. Bruno's set keeps the ROM
 file of the installation, for example, and mine replaces it.
 
 On the 14-inch I have not tried Bruno's set. Its sound driver, Sound Support, only accepts the 12-inch.
@@ -55,8 +55,7 @@ In this order. Every file is a `.bin` that StuffIt Expander opens, unless its ow
 | 9 | **AirPort Extreme** 3.0 or later | [MacOS9-Airport-Extreme](https://github.com/UnexpectedBomb/MacOS9-Airport-Extreme) | Three files, see its page |
 
 And if you want it: **CPUTempCSM** 2.0 or later, the temperatures in the Control Strip, from
-[MacOS9-G4-CPU-Temp](https://github.com/UnexpectedBomb/MacOS9-G4-CPU-Temp). What it calls "CPU" on this iBook is a sensor near the power
-supply and the memory.
+[MacOS9-G4-CPU-Temp](https://github.com/UnexpectedBomb/MacOS9-G4-CPU-Temp).
 
 ## How to install it
 
@@ -114,9 +113,11 @@ I did this once, on one iBook, and put the files in one after the other as I mad
   Trackpad Driver silences it a minute after the last touch, so the iBook should then go to sleep by itself. I have not checked
   that yet. An iBook whose trackpad nobody has touched since the startup does go to sleep by itself.
 - **After a sleep** it takes about 10 to 13 seconds until the pointer moves again. The whole iBook needs that long.
-- **Heat:** CPU Speed has no heat brake on the iBook. Mac OS X switches it to half speed when the sensor near the power supply and the memory
-  reads 63 °C, and at full speed mine has read 68 °C there. Choose Automatic or Half speed if yours gets that warm.
-- **Virtual memory:** turn it off in the Memory control panel. OpenGL games need that.
+- **Heat:** at full speed the iBook gets warmer. Choose Automatic in CPU Speed if you do not want that. CPU Speed also switches to half
+  speed when it gets too hot, at [Mac OS X's limits](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed#the-heat-brake). Under the processor that is 83 °C,
+  where mine has read 68 °C at most. Without CPU Speed nothing slows it down: the ROM file alone already runs it at full speed.
+- **Virtual memory:** turn it off in the Memory control panel. OpenGL games need that, and so does CPUTempCSM, because CPU Speed reads the same
+  sensors.
 - **Newer versions of Bruno's trackpad driver** (1.2 to 1.4) are made to go with Bruno's sleep extension. I have not tried them with this set.
 
 **Not tried on the 14-inch, or not written down:** playing a DVD, an external display, Bluetooth, FireWire disks, burning discs, AirPort after
