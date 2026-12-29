@@ -8,17 +8,17 @@ iBook G4 of mid 2005.
 | an **AlBook** (aluminum PowerBook G4) | **`MacOSROM_AlBook_1.0.bin`** |
 | an **iBook G4 of mid 2005** | **`MacOSROM_iBook2005_1.0.bin`** |
 
-Both are on the [Releases](../../releases) page. How much the file does for you [depends on the model](#which-laptop-do-you-have).
+Both are on the [Releases](../../releases) page. How much the ROM does for you [depends on the model](#which-laptop-do-you-have).
 **Four AlBooks should not use it:** the 12-inch models of 2003 (PowerBook6,1 and 6,2) have ROM files of their own, and on those of late 2005
-(PowerBook5,8 and 5,9) I know of nobody who got Mac OS 9 to start.
+(PowerBook5,8 and 5,9) there are zero reports (so far) of Mac OS 9 being able to actually boot at all.
 
 Apple made these laptops for Mac OS X only. The community of [Mac OS 9 Lives](https://macos9lives.com) found ways to start Mac OS 9 on most
 of them, but much did not work afterwards. On my 15-inch PowerBook and my 14-inch iBook there was no sound, the brightness keys were dead, and
-Mac OS 9 could not put them to sleep. The PowerBook's processor ran at half its speed. With these ROM files, and the extensions that each
+Mac OS 9 could not put them to sleep (among other problems). The PowerBook's processor ran at half its speed. With these ROM files, and the extensions that each
 laptop's page lists, all of that works.
 
 > **Status: it works on real hardware,** on my own two laptops with Mac OS 9.2.2: a 15-inch PowerBook G4 1.5 GHz (PowerBook5,4) and a 14-inch
-> iBook G4 of mid 2005 (PowerBook6,7). On the other models nobody has tried these two files yet. It is a hobby project, offered as-is.
+> iBook G4 of mid 2005 (PowerBook6,7). I would appreciate reports of these ROMs working on other models as well.
 
 ## Which laptop do you have?
 
@@ -26,27 +26,27 @@ laptop's page lists, all of that works.
 This Mac from the Apple menu in Mac OS X, and click More Info. It is in the hardware overview, in the line Model Identifier or Machine
 Model. An iBook G4 calls itself PowerBook6,3, 6,5 or 6,7.
 
-| Laptop | Model identifier | ROM file | What it does there |
+| Laptop | Model identifier | ROM file | Features added/fixed |
 |---|---|---|---|
-| **PowerBook G4 15-inch,** 1.5 GHz (2004) | PowerBook5,4 | AlBook | **Tested:** everything on **[its page](PowerBook5-4.md)** |
-| PowerBook G4 15-inch, 1.33 GHz (2004) | PowerBook5,4 | AlBook | **Expected:** everything on [the same page](PowerBook5-4.md) |
-| PowerBook G4 17-inch, 1.5 GHz (2004) | PowerBook5,5 | AlBook | **Expected:** full speed with [CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed), Ethernet on a gigabit network, the PC Card slot |
-| PowerBook G4 15-inch, 1.5 and 1.67 GHz (early 2005) | PowerBook5,6 | AlBook | **Expected:** the same three things |
-| PowerBook G4 17-inch, 1.67 GHz (early 2005) | PowerBook5,7 | AlBook | **Expected:** the same three things |
-| PowerBook G4 15-inch, 1.0 and 1.25 GHz (late 2003) | PowerBook5,2 | AlBook | **Expected:** Ethernet on a gigabit network, the PC Card slot |
-| PowerBook G4 17-inch, 1.33 GHz (late 2003) | PowerBook5,3 | AlBook | **Expected:** the same two things. If your brightness keys work, keep the ROM file you have |
-| PowerBook G4 17-inch, 1.0 GHz (early 2003) | PowerBook5,1 | AlBook | **Expected:** the PC Card slot, and perhaps Ethernet on a gigabit network. Two owners have tested the slot's repair on theirs, in [an earlier ROM file](https://github.com/UnexpectedBomb/MacOS9-AlBook-CardBus) |
+| **PowerBook G4 15-inch,** 1.5 GHz (2004) | PowerBook5,4 | AlBook | **Tested:** all features listed **[here](PowerBook5-4.md)** |
+| PowerBook G4 15-inch, 1.33 GHz (2004) | PowerBook5,4 | AlBook | **Expected:** all features listed [here](PowerBook5-4.md) |
+| PowerBook G4 17-inch, 1.5 GHz (2004) | PowerBook5,5 | AlBook | **Expected:** full speed with [CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed), gigabit Ethernet, Cardbus |
+| PowerBook G4 15-inch, 1.5 and 1.67 GHz (early 2005) | PowerBook5,6 | AlBook | **Expected:** full CPU speed, gigabit Ethernet, Cardbus |
+| PowerBook G4 17-inch, 1.67 GHz (early 2005) | PowerBook5,7 | AlBook | **Expected:** full CPU speed, gigabit Ethernet, Cardbus |
+| PowerBook G4 15-inch, 1.0 and 1.25 GHz (late 2003) | PowerBook5,2 | AlBook | **Expected:** gigabit Ethernet, Cardbus |
+| PowerBook G4 17-inch, 1.33 GHz (late 2003) | PowerBook5,3 | AlBook | **Expected:** gigabit Ethernet, Cardbus. If your brightness keys work, keep the ROM file you have |
+| PowerBook G4 17-inch, 1.0 GHz (early 2003) | PowerBook5,1 | AlBook | **Expected:** gigabit Ethernet, Cardbus. Two owners have tested the slot's repair on theirs, in [an earlier ROM file](https://github.com/UnexpectedBomb/MacOS9-AlBook-CardBus) |
 | PowerBook G4 12-inch, 1.33 and 1.5 GHz (2004 and 2005) | PowerBook6,4 and 6,8 | AlBook | **Expected:** full speed with CPU Speed |
-| **iBook G4 14-inch,** 1.42 GHz (mid 2005) | PowerBook6,7 | iBook | **Tested:** everything on **[its page](iBook-PowerBook6-7.md)** |
-| iBook G4 12-inch, 1.33 GHz (mid 2005) | PowerBook6,7 | iBook | **Expected:** everything on [the same page](iBook-PowerBook6-7.md). Bruno Castelló has made [another set](iBook-PowerBook6-7.md#the-12-inch-ibook) for this one and tested it there, so for now that is the safer choice. Install one set or the other, not a mix |
+| **iBook G4 14-inch,** 1.42 GHz (mid 2005) | PowerBook6,7 | iBook | **Tested:** all features listed **[here](iBook-PowerBook6-7.md)** |
+| iBook G4 12-inch, 1.33 GHz (mid 2005) | PowerBook6,7 | iBook | **Expected:** all features listed [here](iBook-PowerBook6-7.md). Bruno Castelló has made [another set](iBook-PowerBook6-7.md#the-12-inch-ibook) for this one and tested it there, so for now that is the safer choice. Install one set or the other; don't mix them |
 | iBook G4 12- and 14-inch (2004) | PowerBook6,5 | iBook | **Expected:** full speed with CPU Speed, and [nothing else](Other-PowerBooks.md#the-ibook-g4-of-2004) |
-| PowerBook G4 12-inch, 867 MHz (early 2003) | PowerBook6,1 | [knobsnswitches'](https://forums.macos9lives.com/index.php?topic=7904.0) | Use that one: it was made for this model, and brings it sound. With mine in its place the sound would be gone |
-| PowerBook G4 12-inch, 1.0 GHz (late 2003) | PowerBook6,2 | [ssp3's](https://forums.macos9lives.com/index.php?topic=6894.0) | Use that one, for the same reason. With mine in its place, Mac OS 9 would most likely not start by itself either |
-| PowerBook G4 15- and 17-inch (late 2005) | PowerBook5,8 and 5,9 | none | I know of nobody who got Mac OS 9 to start on them |
-| iBook G4 12- and 14-inch (late 2003) | PowerBook6,3 | none | Nothing here yet. See the Field Guide below |
+| PowerBook G4 12-inch, 867 MHz (early 2003) | PowerBook6,1 | [knobsnswitches](https://forums.macos9lives.com/index.php?topic=7904.0) | Use knobsnswitches' ROM: it was made for this model, and it fixes sound. |
+| PowerBook G4 12-inch, 1.0 GHz (late 2003) | PowerBook6,2 | [ssp3](https://forums.macos9lives.com/index.php?topic=6894.0) | Use ssp3's ROM |
+| PowerBook G4 15- and 17-inch (late 2005) | PowerBook5,8 and 5,9 | none | N/A (Mac OS 9 doesn't boot) |
+| iBook G4 12- and 14-inch (late 2003) | PowerBook6,3 | none | N/A; see Field Guide below |
 
-**Tested** means that I run the file on that laptop. **Expected** means that nobody has tried it there yet, but the laptop has the parts that the
-file is made for. Where the table names single things, everything else should stay as it is with the community's ROM file, which mine is based
+**Tested** means that I run the file on that laptop. **Expected** means I haven't gotten any confirmed reports of the ROM working, but the laptop has the parts that the
+ROM is made for. Where the table names single things, everything else should stay as it is with the community's ROM file, which mine is based
 on. If yours was changed for your model, mine takes that away. **[Other PowerBooks](Other-PowerBooks.md)** says more about each of these
 models, and how to try it. If you do, please [tell me](../../issues) how it went.
 
