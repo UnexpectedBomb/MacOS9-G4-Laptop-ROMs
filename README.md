@@ -108,9 +108,9 @@ runs.
   have. The script changes it to `ati`, so ATI's display driver gets to set the light. That driver is not in the ROM file: it is ATI Jasper
   Display Driver for the PowerBook, or ATI Snowy Display Driver for the iBook, from [MacOS9-Radeon-R3xx](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx). On the PowerBook5,4 it also changes the panel's number, by which the driver knows in which
   direction the light gets brighter.
-- **Sleep:** the script clears the bits that say that the processor can change its speed. With them set, and a CPU plugin installed, Mac OS 9
-  tried to change it at the end of the startup, and froze. The NanoKernel gets an entry for the 7447A in its table of processors, by Elliot
-  Nunn.
+- **Sleep:** the script clears the bits that say that the processor can change its speed. With them set, and a CPU plugin installed, my
+  PowerBook froze at the end of the startup, when Mac OS 9 tried to change the speed. I haven't tried the iBook without this change. The
+  NanoKernel gets an entry for the 7447A in its table of processors, by Elliot Nunn.
 - **CPU Speed:** the speed switch is a bit that only the NanoKernel can write, so the NanoKernel gets a call for it, number 113.
 - **Ethernet:** Apple's driver does not know the PowerBook5,4's Ethernet chip, a Marvell 88E1111, and set the wrong speed for it. Five changed
   words in the driver make it treat the chip like a similar one that it knows.
