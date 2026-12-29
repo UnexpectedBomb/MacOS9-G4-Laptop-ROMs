@@ -17,13 +17,13 @@ worked out the sound part on one. So all of it should work there too, but I have
 | **Starting up** | Nothing to type in Open Firmware |
 | **Processor** | Full speed, 1.5 GHz. With CPU Speed also half speed, by hand or automatically |
 | **Screen** | Seven sizes from 640 x 480 to 1280 x 854, in 256 colors, Thousands and Millions. The brightness keys work |
-| **Windows and games** | Drawn by the graphics chip. Unreal Tournament runs at 71 to 84 frames per second in 1024 x 768 |
+| **Windows and games** | Drawn by the graphics chip. Unreal Tournament runs at 71 to 91 frames per second in 1024 x 768 |
 | **Second display** | On the DVI port |
 | **Sound** | From the speakers and in headphones |
-| **Network** | Ethernet, also on a gigabit network. AirPort Extreme with WPA2 |
-| **Sleep** | With Special > Sleep, and by itself after about one and a half times the time you set in Energy Saver. It woke up after each of its last 17 sleeps |
+| **Network** | Gigabit Ethernet. AirPort Extreme with WPA2 |
+| **Sleep** | With Special > Sleep, and by itself after about one and a half times the time you set in Energy Saver. It woke up after each of its last 19 sleeps |
 | **Keyboard light** | With its keys F8, F9 and F10 |
-| **PC Card slot** | Tried with a USB card, a mouse and a keyboard |
+| **CardBus** | The PC Card slot works. Tried with a USB card, a mouse and a keyboard |
 | **USB** | At USB 1.1 speed |
 | **DVDs** | Two films played at full speed, with a modified Apple DVD Player |
 | **Temperatures** | In the Control Strip |
@@ -37,7 +37,7 @@ In this order. Every file is a `.bin` that StuffIt Expander opens, unless its ow
 | 1 | **Mac OS ROM**, from `MacOSROM_AlBook_1.0.bin` | [Releases](../../releases) | System Folder, in place of the one there |
 | 2 | **Apple CPU Plugins 7447A**, for sleep | [Releases](../../releases) | System Folder > Extensions > Multiprocessing, in place of **Apple CPU Plugins** |
 | 3 | **Sleep Assistant** 2.0 or later, for sleep | [MacOS9-Sleep-Assistant](https://github.com/UnexpectedBomb/MacOS9-Sleep-Assistant) | Extensions |
-| 4 | **ATI Jasper Display Driver**, **ATI R3xx 2D Accelerator** and **ATI R3xx 3D Accelerator**, for the screen, windows and games | [MacOS9-Radeon-R3xx](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx) | Extensions. **First turn off nine of ATI's own extensions,** as that page says |
+| 4 | **ATI Jasper Display Driver**, **ATI R3xx 2D Accelerator**, **ATI R3xx 3D Accelerator** and **OpenGLRendererATI** 1.3.5, for the screen, the brightness keys, windows and games | [MacOS9-Radeon-R3xx](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx) | Extensions. OpenGLRendererATI replaces the one there. **First turn off nine of ATI's own extensions,** as that page says |
 | 5 | **CPU Speed** | [MacOS9-CPU-Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed) | Control Panels |
 | 6 | **Keyboard Backlight Extension** | [MacOS9-Keyboard-Backlight](https://github.com/UnexpectedBomb/MacOS9-Keyboard-Backlight) | Extensions |
 | 7 | **AirPort Extreme** 3.0 or later | [MacOS9-Airport-Extreme](https://github.com/UnexpectedBomb/MacOS9-Airport-Extreme) | Three files, see its page |
@@ -70,7 +70,7 @@ These steps are for a PowerBook that already starts Mac OS 9.2.2. If yours does 
      advised for these Macs, put it back first.
    - Move **Sleep Assistant** into System Folder > Extensions.
 6. **Restart,** hold Option at the startup sound, and choose Mac OS 9.
-7. **Install the rest,** each file as its own page says, and restart once more.
+7. **Install the rest,** each file as its own page says. Turn virtual memory off in the Memory control panel, and restart once more.
 
 This is how I exchange the ROM file myself: from Mac OS X, not from the Mac OS 9 that runs from it. And the files belong together: the new
 CPU plugin with an older ROM file froze my PowerBook at startup.
@@ -139,7 +139,7 @@ card in the PC Card slot. If you know, please [tell me](../../issues).
 - **It stops at a gray screen right after the startup sound:** the ROM file in the System Folder is not the new one. That is how this PowerBook
   stops with the community's file.
 - **It freezes later in the startup:** start from Mac OS X or another disk, and take out what you installed last. Holding Shift during
-  startup turns extensions off, but not the display driver, and probably not the CPU plugin either.
+  startup turns extensions off, but most likely neither the display driver nor the CPU plugin.
 - **To go back,** start from Mac OS X or another disk, put your old ROM file back **and** take the CPU plugin out. With the older ROM files, my
   PowerBook froze with either plugin, Apple's or this one. The old ROM file also needs the Open Firmware lines again that you used with it: if
   you turned them off in step 3, type `setenv use-nvramrc? true` and `reset-all`.

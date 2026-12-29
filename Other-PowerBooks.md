@@ -1,7 +1,7 @@
 # Other aluminum PowerBooks, and the iBook G4 of 2004
 
 I made the ROM file for AlBooks, `MacOSROM_AlBook_1.0.bin`, on my [PowerBook5,4](PowerBook5-4.md), and it has run on no other model. Five of its
-changes are for that model only. The other three should help every AlBook that has the same parts: Ethernet on a gigabit network, the PC Card slot,
+changes are for that model only. The other three should help every AlBook that has the same parts: gigabit Ethernet, CardBus (the PC Card slot),
 and the speed switch for CPU Speed. This page says what I expect the file to do on each of the others.
 
 > **I haven't gotten any reports of this file on these models yet.** What the page says is concluded from the parts that these PowerBooks have, as startup logs and
@@ -16,14 +16,14 @@ and the speed switch for CPU Speed. This page says what I expect the file to do 
 
 | PowerBook | What the file should do for it, as it is | What a later version could add (not in this file) |
 |---|---|---|
-| **PowerBook5,5**<br>17-inch, 1.5 GHz (2004) | Gigabit Ethernet, the PC Card slot, full speed with [CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed) | Start without typing, full speed from the start, the brightness keys, and start with a CPU plugin installed, a first step toward sleep |
-| **PowerBook5,6**<br>15-inch, 1.5 and 1.67 GHz (early 2005) | The same | The same |
-| **PowerBook5,7**<br>17-inch, 1.67 GHz (early 2005) | The same | The same |
-| **PowerBook5,2** and **5,3**<br>15- and 17-inch, 1.0 to 1.33 GHz (late 2003) | Gigabit Ethernet, the PC Card slot | Start without typing, the brightness keys |
+| **PowerBook5,5**<br>17-inch, 1.5 GHz (2004) | Gigabit Ethernet, CardBus, full speed with [CPU Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed) | Start without typing, full speed from the start, the brightness keys, and start with a CPU plugin installed, a first step toward sleep |
+| **PowerBook5,6**<br>15-inch, 1.5 and 1.67 GHz (early 2005) | Gigabit Ethernet, CardBus, full speed with CPU Speed | Start without typing, full speed from the start, the brightness keys, and start with a CPU plugin installed, a first step toward sleep |
+| **PowerBook5,7**<br>17-inch, 1.67 GHz (early 2005) | Gigabit Ethernet, CardBus, full speed with CPU Speed | Start without typing, full speed from the start, the brightness keys, and start with a CPU plugin installed, a first step toward sleep |
+| **PowerBook5,2** and **5,3**<br>15- and 17-inch, 1.0 to 1.33 GHz (late 2003) | Gigabit Ethernet, CardBus | Start without typing, the brightness keys |
 | **PowerBook6,4** and **6,8**<br>12-inch, 1.33 and 1.5 GHz (2004 and 2005) | Full speed with CPU Speed | Start without typing, full speed from the start |
-| **PowerBook5,1**<br>17-inch, 1.0 GHz (early 2003) | The PC Card slot, and perhaps gigabit Ethernet | Perhaps a cure for its speakers, which only play with a plug in the headphone jack |
+| **PowerBook5,1**<br>17-inch, 1.0 GHz (early 2003) | CardBus, and perhaps gigabit Ethernet | Perhaps a cure for its speakers, which only play with a plug in the headphone jack |
 | **PowerBook6,1** and **6,2**<br>12-inch, 867 MHz and 1.0 GHz (2003) | Nothing. **Keep the ROM file made for your model,** see the [front page](README.md#which-laptop-do-you-have) | Nothing |
-| **PowerBook5,8** and **5,9**<br>15- and 17-inch, 1.67 GHz (late 2005) | Nothing: I have found nobody who got Mac OS 9 to start on them | Nothing yet |
+| **PowerBook5,8** and **5,9**<br>15- and 17-inch, 1.67 GHz (late 2005) | Nothing: I haven't found any reports of Mac OS 9 starting on them | Nothing yet |
 
 **The PowerBook5,5 is the closest relative of the 5,4,** and should gain the most. One thing is open there: CPU Speed needs the pin that sets the
 processor's voltage, and I have not seen yet where a 5,5 has it. If it is not where the others have it, CPU Speed switches nothing. The other
@@ -31,7 +31,7 @@ models differ more:
 
 - **PowerBook5,6: the sound.** Its owners type a line with the word `screamer`, which hides the sound chip from Mac OS 9 ([topic
   4781](https://forums.macos9lives.com/index.php?topic=4781.0)). The one who found it could not start without it, and wrote first that there
-  is no sound with it, and later that there was. I know of nobody who started a 5,6 without that line: the owner in that topic who got
+  is no sound with it, and later that there was. I haven't found any report of a 5,6 starting without that line: the owner in that topic who got
   sound by leaving it out has a [PowerBook5,2](https://forums.macos9lives.com/index.php?topic=7607.0). There may be another way: it is the
   same chip as in the iBook, wired in the same way, so [iBook Sound](iBook-PowerBook6-7.md) could probably be taught to play on it.
 - **PowerBook5,7: the sound.** The one owner I know of who runs Mac OS 9 on it could not start without that line, and so has no sound. The
@@ -110,7 +110,8 @@ there is no slot, as in the 12-inch models. I have no reports on that yet.
   Assistant, which knows only the PowerBook5,4 and the PowerBook6,7.
 - **The other pieces** do not need a ROM file of mine: the [ATI extensions](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx) for the PowerBooks with a
   Mobility Radeon 9600 or 9700 (5,2 to 5,7), the [keyboard light](https://github.com/UnexpectedBomb/MacOS9-Keyboard-Backlight), and
-  [AirPort Extreme](https://github.com/UnexpectedBomb/MacOS9-Airport-Extreme). Their pages say on which models they should work.
+  [AirPort Extreme](https://github.com/UnexpectedBomb/MacOS9-Airport-Extreme). Their pages say on which models they should work. With the ATI
+  extensions the screen may stay dark on an untested PowerBook, so read that page first.
 
 ### Full speed without any ROM file
 

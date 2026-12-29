@@ -50,12 +50,16 @@ In this order. Every file is a `.bin` that StuffIt Expander opens, unless its ow
 | 4 | **iBook Sound** 1.1 | [Releases](../../releases) | Extensions |
 | 5 | **Trackpad Driver** 1.2.2 | [Releases](../../releases) | Extensions |
 | 6 | **Trackpad**, the control panel for it | `Trackpad.bin` in [version 1.1 of Bruno's MacOS9-Trackpad](https://github.com/brunocastello/MacOS9-Trackpad/releases/tag/v1.1) | Control Panels |
-| 7 | **ATI Snowy Display Driver**, **ATI R3xx 2D Accelerator** and **ATI R3xx 3D Accelerator**, for the screen, windows and games | [MacOS9-Radeon-R3xx](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx) | Extensions. **First turn off nine of ATI's own extensions,** as that page says |
+| 7 | **ATI Snowy Display Driver**, **ATI R3xx 2D Accelerator**, **ATI R3xx 3D Accelerator** and **OpenGLRendererATI** 1.3.5, for the screen, the brightness keys, windows and games | [MacOS9-Radeon-R3xx](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx) | Extensions. OpenGLRendererATI replaces the one there. **First turn off nine of ATI's own extensions,** as that page says |
 | 8 | **CPU Speed** | [MacOS9-CPU-Speed](https://github.com/UnexpectedBomb/MacOS9-CPU-Speed) | Control Panels |
 | 9 | **AirPort Extreme** 3.0 or later | [MacOS9-Airport-Extreme](https://github.com/UnexpectedBomb/MacOS9-Airport-Extreme) | Three files, see its page |
 
-And if you want it: **CPUTempCSM** 2.0 or later, the temperatures in the Control Strip, from
-[MacOS9-G4-CPU-Temp](https://github.com/UnexpectedBomb/MacOS9-G4-CPU-Temp).
+And if you want them:
+
+- **CPUTempCSM** 2.0 or later: the temperatures in the Control Strip, from
+  [MacOS9-G4-CPU-Temp](https://github.com/UnexpectedBomb/MacOS9-G4-CPU-Temp).
+- **ATI DVD Decoder:** DVDs, from [MacOS9-Radeon-R3xx](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx#dvds). The modified Apple DVD
+  Player that it needs opens on mine, but I could not play a disc, because the iBook's drive is broken.
 
 ## How to install it
 
@@ -81,7 +85,7 @@ These steps are for an iBook that already has Mac OS 9.2.2 on its disk. If yours
      move those to **Old files** first.
 6. **Restart,** hold Option at the startup sound, and choose Mac OS 9.
 7. Open the **Sound** control panel. **iBook Speakers** is in its list of outputs: choose it, if it is not chosen already.
-8. **Install the rest,** each file as its own page says, and restart once more.
+8. **Install the rest,** each file as its own page says. Turn virtual memory off in the Memory control panel, and restart once more.
 
 This is how I exchange the ROM file myself: from Mac OS X or another Mac, not from the Mac OS 9 that runs from it. And the files belong
 together: on my PowerBook, the new CPU plugin with an older ROM file froze the startup.
@@ -128,7 +132,7 @@ a sleep, and a sleep on battery power. The microphone has no driver. If you know
 - **It stops at a gray screen right after the startup sound:** the ROM file in the System Folder is not the new one. That is how this iBook
   stops with the community's file.
 - **It freezes later in the startup:** start from Mac OS X or another disk, and take out what you installed last. Holding Shift during
-  startup turns extensions off, but not the display driver, and probably not the CPU plugin either.
+  startup turns extensions off, but most likely neither the display driver nor the CPU plugin.
 - **To go back,** start from Mac OS X or another disk, put your old ROM file back **and** take the CPU plugin out. The old ROM file also needs
   the Open Firmware lines again that you used with it: if you turned them off in step 3, type `setenv use-nvramrc? true` and `reset-all`.
 - **To report a problem,** open an [issue](../../issues) with your iBook's screen size, what you installed, and the log it is about from the

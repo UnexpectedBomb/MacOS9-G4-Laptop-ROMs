@@ -50,6 +50,8 @@ ROM is made for. Where the table names single things, everything else should sta
 on. If yours was changed for your model, mine takes that away. **[Other PowerBooks](Other-PowerBooks.md)** says more about each of these
 models, and how to try it. If you do, please [tell me](../../issues) how it went.
 
+knobsnswitches' and ssp3's ROM files are attached to their posts on macos9lives. You only see them when you are logged in there.
+
 My [Field Guide for all unsupported G4 machines](https://forums.macos9lives.com/index.php?topic=7920.0) on macos9lives shows what works
 on every one of the later G4 Macs.
 
@@ -78,10 +80,10 @@ Both start from the ROM file that the community uses on these Macs, by darthnVad
 | **Starting up:** Mac OS 9 sees a processor that it knows, so nothing has to be typed in Open Firmware. Mac OS X still sees the real one | PowerBook5,4 | PowerBook6,7 |
 | **Speed:** the processor runs at full speed from the start. Without this change the PowerBook's ran at half | PowerBook5,4 | PowerBook6,7 |
 | **Sound** | PowerBook5,4: it works, with samoflange's fix | PowerBook6,7: Apple's own sound driver crashes this iBook at startup, so it is kept out. iBook Sound takes its place |
-| **Brightness:** the keys and the slider in the Monitors control panel work | PowerBook5,4 | PowerBook6,7 |
+| **Brightness:** the keys and the slider in the Monitors control panel work, together with the [display driver for the laptop's Radeon](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx) | PowerBook5,4 | PowerBook6,7 |
 | **Sleep:** a CPU plugin can load without freezing the startup. Apple CPU Plugins 7447A then puts the processor to sleep | PowerBook5,4 | PowerBook6,7 |
 | **CPU Speed:** the control panel can switch between full and half speed | PowerBook5,4 to 5,7, 6,4 and 6,8 | PowerBook6,5 and 6,7 |
-| **Ethernet** works on a gigabit network too | PowerBook5,2 to 5,7, and perhaps 5,1 | not needed |
+| **Gigabit Ethernet:** the Ethernet port works on a gigabit network too | PowerBook5,2 to 5,7, and perhaps 5,1 | not needed |
 | **CardBus:** the PC Card slot works | PowerBook5,1 to 5,7 | has none |
 
 The first five ask for the model's name first, so each acts only on the model that I made it for. Sound and brightness also need values that
@@ -103,7 +105,8 @@ runs.
 - **Sound on the iBook:** the script changes one name (to `screamer`), so that Mac OS 9 does not load its sound driver, the one that
   crashed.
 - **Brightness:** the firmware's description sends Mac OS 9's brightness driver to an NVIDIA display driver, which these laptops do not
-  have. The script changes it to `ati`. On the PowerBook5,4 it also changes the panel's number, by which the driver knows in which
+  have. The script changes it to `ati`, so ATI's display driver gets to set the light. That driver is not in the ROM file: it is ATI Jasper
+  Display Driver for the PowerBook, or ATI Snowy Display Driver for the iBook, from [MacOS9-Radeon-R3xx](https://github.com/UnexpectedBomb/MacOS9-Radeon-R3xx). On the PowerBook5,4 it also changes the panel's number, by which the driver knows in which
   direction the light gets brighter.
 - **Sleep:** the script clears the bits that say that the processor can change its speed. With them set, and a CPU plugin installed, Mac OS 9
   tried to change it at the end of the startup, and froze. The NanoKernel gets an entry for the 7447A in its table of processors, by Elliot
