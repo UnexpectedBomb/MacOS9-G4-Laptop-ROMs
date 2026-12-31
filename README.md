@@ -1,24 +1,24 @@
 # MacOS9-G4-Laptop-ROMs
 
-**Two Mac OS ROM files for running Mac OS 9.2.2 on Apple's last G4 laptops:** one for the aluminum PowerBook G4, the "AlBook", and one for the
-iBook G4 of mid 2005.
+**Two Mac OS ROM files for running Mac OS 9.2.2 on Apple's last G4 laptops:** one for the aluminum PowerBook G4 (the "AlBook") and one for the mid-2005
+iBook G4.
 
 | If you have | use this ROM file |
 |---|---|
 | an **AlBook** (aluminum PowerBook G4) | **`MacOSROM_AlBook_1.0.bin`** |
-| an **iBook G4 of mid 2005** | **`MacOSROM_iBook2005_1.0.bin`** |
+| an **iBook G4 (mid 2005)** | **`MacOSROM_iBook2005_1.0.bin`** |
 
 Both are on the [Releases](../../releases) page. How much the ROM does for you [depends on the model](#which-laptop-do-you-have).
 **Four AlBooks should not use it:** the 12-inch models of 2003 (PowerBook6,1 and 6,2) have ROM files of their own, and on those of late 2005
-(PowerBook5,8 and 5,9) there are zero reports (so far) of Mac OS 9 being able to actually boot at all.
+(PowerBook5,8 and 5,9 also known as the "DLSD" models) there are zero reports (so far) of Mac OS 9 being able to actually boot at all.
 
 Apple made these laptops for Mac OS X only. The community of [Mac OS 9 Lives](https://macos9lives.com) found ways to start Mac OS 9 on most
 of them, but much did not work afterwards. On my 15-inch PowerBook and my 14-inch iBook there was no sound, the brightness keys were dead, and
-Mac OS 9 could not put them to sleep (among other problems). The PowerBook's processor ran at half its speed. With these ROM files, and the extensions that each
-laptop's page lists, all of that works.
+Mac OS 9 could not put them to sleep (among other problems). The PowerBook's processor was locked at half its speed. With these ROM files, and the extensions that each
+laptop's page lists, all of those issues have been fixed.
 
-> **Status: it works on real hardware,** on my own two laptops with Mac OS 9.2.2: a 15-inch PowerBook G4 1.5 GHz (PowerBook5,4) and a 14-inch
-> iBook G4 of mid 2005 (PowerBook6,7). I would appreciate reports of these ROMs working on other models as well.
+> **Status: it works on real hardware,** on my own two laptops with Mac OS 9.2.2: a 15-inch PowerBook G4 1.5 GHz (PowerBook5,4) and a 14-inch mid-2005
+> iBook G4 (PowerBook6,7). I would appreciate reports of these ROMs working on other models as well.
 
 ## Which laptop do you have?
 
